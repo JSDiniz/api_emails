@@ -21,11 +21,18 @@ export const doctorAvailabilityMock: DoctorAvailability[] = [
       { date: "2026-12-29", periods: [{ start: "08:00", end: "12:00" }] },
 
       // ===== JANEIRO 2027 =====
-      { date: "2026-01-16", periods: [{ start: "13:30", end: "17:00" }] },
-      { date: "2026-01-19", periods: [{ start: "08:30", end: "12:00" }] },
-      { date: "2026-01-23", periods: [{ start: "13:30", end: "17:00" }] },
-      { date: "2026-01-26", periods: [{ start: "08:30", end: "12:00" }] },
-      { date: "2026-01-30", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-01-16", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-01-19", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-01-23", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-01-26", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-01-30", periods: [{ start: "13:30", end: "17:00" }] },
+
+      // ===== FEVEREIRO 2027 =====
+      { date: "2027-02-16", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-02-20", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-02-23", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-02-27", periods: [{ start: "13:30", end: "17:00" }] },
+
     ],
   },
   // {

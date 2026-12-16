@@ -12,6 +12,7 @@ import availabilityRoutes from "./routes/availability.routes";
 import handleError from "./errors/handleError";
 
 const app: Application = express();
+
 app.use(cors());
 
 app.use(
@@ -21,6 +22,14 @@ app.use(
         }
     })
 );
+
+// Rota inicial da API
+app.get("/", (req, res) => {
+    return res.status(200).json({
+        status: "success",
+        message: "API funcionando corretamente!",
+    });
+});
 
 app.use("/whatsapp", whatsappRoutes)
 app.use("/webhooks/whatsapp", whatsappWebhookRoutes);
