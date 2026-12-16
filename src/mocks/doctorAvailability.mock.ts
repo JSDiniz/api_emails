@@ -33,6 +33,69 @@ export const doctorAvailabilityMock: DoctorAvailability[] = [
       { date: "2027-02-23", periods: [{ start: "08:30", end: "12:00" }] },
       { date: "2027-02-27", periods: [{ start: "13:30", end: "17:00" }] },
 
+      // ===== MARÇO 2027 =====
+      { date: "2027-03-20", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-03-23", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-03-27", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-03-30", periods: [{ start: "08:30", end: "12:00" }] },
+
+      // ===== ABRIL 2027 =====
+      { date: "2027-04-05", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-04-06", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-04-07", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-04-27", periods: [{ start: "08:30", end: "12:00" }] },
+
+      // ===== MAIO 2027 =====
+      { date: "2027-05-15", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-05-18", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-05-22", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-05-25", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-05-29", periods: [{ start: "13:30", end: "17:00" }] },
+
+      // ===== JUNHO 2027 =====
+      { date: "2027-06-19", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-06-22", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-06-26", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-06-29", periods: [{ start: "08:30", end: "12:00" }] },
+
+      // ===== JULHO 2027 =====
+      { date: "2027-07-17", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-07-20", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-07-24", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-07-27", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-07-31", periods: [{ start: "13:30", end: "17:00" }] },
+
+      // ===== AGOSTO 2027 =====
+      { date: "2027-08-14", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-08-21", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-08-24", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-08-28", periods: [{ start: "13:30", end: "17:00" }] },
+
+      // ===== SETEMBRO 2027 =====
+      { date: "2027-09-11", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-09-18", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-09-25", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-09-28", periods: [{ start: "08:30", end: "12:00" }] },
+
+      // ===== OUTUBRO 2027 =====
+      { date: "2027-10-16", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-10-19", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-10-23", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-10-26", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-10-30", periods: [{ start: "13:30", end: "17:00" }] },
+
+      // ===== NOVEMBRO 2027 =====
+      { date: "2027-11-13", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-11-20", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-11-27", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-11-30", periods: [{ start: "08:30", end: "12:00" }] },
+
+      // ===== DEZEMBRO 2027 =====
+      { date: "2027-12-04", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-12-18", periods: [{ start: "13:30", end: "17:00" }] },
+      { date: "2027-12-21", periods: [{ start: "08:30", end: "12:00" }] },
+      { date: "2027-12-28", periods: [{ start: "08:30", end: "12:00" }] },
+
     ],
   },
   // {
